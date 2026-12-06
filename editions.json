@@ -1,1 +1,97 @@
-[]
+[
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-06T19:34:00+01:00",
+    "title": "Politica internazionale – 6 dicembre 2026",
+    "summary": "Ultime 72 ore: conflitto russo-ucraino, sicurezza europea e rapporti USA-Iran. Selezione di sette notizie da fonti internazionali.",
+    "news": [
+      {
+        "title": "Russia-Ucraina: secondo la CIA, improbabile una pace prima della primavera 2027",
+        "text": "Il direttore della CIA John Ratcliffe ritiene improbabile che Putin consideri seriamente una soluzione diplomatica prima della fine dell'inverno. La valutazione dipende anche dalla capacità di resistenza ucraina. Reuters e AP riportano dichiarazioni concordanti.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/world-news/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says-5069380"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247"
+          }
+        ]
+      },
+      {
+        "title": "Europa: nuova stretta contro la flotta ombra russa",
+        "text": "Una quarantina di Paesi riuniti a Parigi intende intensificare il contrasto alle esportazioni petrolifere russe che aggirano le sanzioni, con ulteriori misure e controlli marittimi nel rispetto del diritto internazionale.",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      },
+      {
+        "title": "NATO: cresce la preoccupazione per il fianco orientale",
+        "text": "Londra sostiene una maggiore cooperazione nella protezione dello spazio aereo dei Paesi confinanti con l'Ucraina dopo le incursioni segnalate in Polonia.",
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      },
+      {
+        "title": "Iran-USA: Doha senza svolta negoziale",
+        "text": "Il Qatar continua la mediazione. Il ministro iraniano Abbas Araghchi conferma la disponibilità al dialogo, avvertendo del rischio di escalation. Le posizioni restano distanti.",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+          }
+        ]
+      },
+      {
+        "title": "Europa e Golfo: maggiore cooperazione strategica",
+        "text": "A Doha emergono proposte di collaborazione in difesa, energia e commercio. Si è tenuto il primo incontro congiunto dei ministri degli Esteri nordico-baltici e del Consiglio di cooperazione del Golfo.",
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings"
+          }
+        ]
+      },
+      {
+        "title": "Palestina: l'ONU rilancia la soluzione dei due Stati",
+        "text": "António Guterres ribadisce il diritto palestinese all'autodeterminazione. Restano divergenze sulle condizioni del ritiro israeliano da Gaza e sul disarmo di Hamas.",
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+          }
+        ]
+      },
+      {
+        "title": "Russia: disinformazione come pressione diplomatica",
+        "text": "Secondo Le Monde, Mosca utilizzerebbe campagne di disinformazione per delegittimare Francia e Regno Unito nei negoziati sull'Ucraina. L'inchiesta riguarda una falsa trascrizione di una conversazione tra i vertici dei due Paesi.",
+        "sources": [
+          {
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/en/international/article/2026/12/05/war-in-ukraine-moscow-uses-propaganda-to-push-europeans-out-of-peace-talks_6795836_4.html"
+          }
+        ]
+      }
+    ],
+    "analysis": "Il quadro suggerisce una crescente frammentazione degli equilibri strategici. L'Europa cerca maggiore autonomia diplomatica e militare, mentre le potenze regionali mediorientali tentano di costruire sistemi di sicurezza meno dipendenti dagli Stati Uniti. Da monitorare: resistenza ucraina durante l'inverno, protezione del fianco orientale NATO, mediazione del Qatar, navigazione nello stretto di Hormuz e cooperazione Europa-Golfo. Nel breve termine appare più probabile la prosecuzione delle tensioni che una loro risoluzione: è una valutazione, non una previsione certa."
+  }
+]
