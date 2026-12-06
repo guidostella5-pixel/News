@@ -1,5 +1,70 @@
 [
   {
+    "topic": "Milano Municipio 4 Forlanini",
+    "date": "2026-12-06T19:43:15+01:00",
+    "title": "Milano Municipio 4 Forlanini – Aggiornamento del 6 dicembre 2026",
+    "summary": "Ricerca estesa a sette giorni per includere gli avvisi locali pubblicati a inizio settimana. Viale Ungheria, aggiornamento su Monluè, pista al Formentano e agenda culturale di QUATTRO.",
+    "news": [
+      {
+        "title": "Viale Ungheria 29, progetto da 13,3 milioni per la futura sede della Polizia locale",
+        "text": "Il 3 dicembre il sito indipendente Milano Comune ha ripreso la delibera n. 1483 del 12 novembre. La scheda ufficiale conferma l’approvazione del documento di fattibilità per riqualificare e adeguare l’edificio di viale Ungheria 29, per 13,3 milioni di euro. La destinazione a sede di zona è riportata da Milano Comune. Le fonti consultate non indicano date di avvio dei lavori o di apertura.",
+        "sources": [
+          {
+            "name": "Comune di Milano – Delibera n. 1483",
+            "url": "https://delibere.comune.milano.it/documents/279178"
+          },
+          {
+            "name": "Milano Comune",
+            "url": "https://www.milanocomune.it/2026/12/03/cosa-ha-deciso-il-comune-9-13-novembre-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Monluè, il programma ufficiale del concerto per i 45 anni di La Nostra Comunità",
+        "text": "Aggiornamento rispetto alla rassegna precedente. La scheda dedicata del Municipio e la locandina collocano il concerto gospel all’Abbazia di San Lorenzo, in via Monluè 87, giovedì 3 dicembre alle 21. Il calendario generale indicava invece mercoledì 2 dicembre. Il programma dedicato prevedeva anche una mostra fotografica dalle 19.30. Le fonti documentano il programma annunciato.",
+        "sources": [
+          {
+            "name": "Comune di Milano – Scheda dell’evento",
+            "url": "https://www.comune.milano.it/web/municipio-4/w/monlue-un-unica-voce-tra-passato-e-futuro"
+          },
+          {
+            "name": "Comune di Milano – Locandina",
+            "url": "https://www.comune.milano.it/documents/7400886/10736863/Monlu%C3%A8%2Bpdf.pdf/57c6b52e-c2e7-bb14-fca1-1d0df1e6f1bf?t=1795516910795"
+          },
+          {
+            "name": "Comune di Milano – Calendario settimanale",
+            "url": "https://www.comune.milano.it/web/municipio-4/w/eventi-della-settimana"
+          }
+        ]
+      },
+      {
+        "title": "Parco Formentano, torna la pista di pattinaggio del Municipio 4",
+        "text": "Il Municipio ha annunciato il 2 dicembre la riapertura stagionale in largo Marinai d’Italia, con inaugurazione programmata venerdì 4 dicembre. QuindiciNews conferma orari e tariffe: feriali 15–19, sabato e festivi 10–13 e 14.30–19.30. La prima ora costa 5 euro con pattini inclusi. Dalla seconda ora le fonti indicano una tariffa illimitata di 8 euro.",
+        "sources": [
+          {
+            "name": "Comune di Milano – Municipio 4",
+            "url": "https://www.comune.milano.it/web/municipio-4/w/municipio-4-on-ice"
+          },
+          {
+            "name": "QuindiciNews",
+            "url": "https://quindicinews.it/2026/12/03/inverno-a-milano-municipio-4-orari-e-tariffe-per-la-pista-al-parco-formentano/"
+          }
+        ]
+      },
+      {
+        "title": "Biblioteca Calvairate, QUATTRO porta in quartiere la storia di Porta Monforte",
+        "text": "QUATTRO aveva in programma per il 5 dicembre alle 16, alla Biblioteca Calvairate di piazzale Martini 16, la presentazione del volume Porta Monforte, che storia!, con i curatori e il presidente del Municipio 4. L’annuncio risale a novembre. Lo stesso calendario segnala altri appuntamenti il 9 dicembre alle 18.30 in viale dei Mille 1 e l’11 dicembre alle 18 al Teatro Menotti.",
+        "sources": [
+          {
+            "name": "QUATTRO",
+            "url": "https://quattromilano.it/2026/11/15/le-prossime-presentazioni-di-porta-monforte-che-storia/"
+          }
+        ]
+      }
+    ],
+    "analysis": "Per Forlanini, viale Ungheria 29 è l’aggiornamento con il maggiore impatto potenziale sui servizi di quartiere. La delibera conferma l’importo e il passaggio alla fattibilità. Per capire quando la sede potrà diventare operativa serviranno gli atti delle fasi successive. A Monluè la scheda dedicata e la locandina concordano sulla data, mentre il calendario settimanale riporta un giorno diverso. Nel resto del Municipio, la pista e gli appuntamenti culturali sono le informazioni con ricaduta più immediata per i residenti."
+  },
+  {
     "topic": "Politica internazionale",
     "date": "2026-12-06T19:34:00+01:00",
     "title": "Politica internazionale – 6 dicembre 2026",
