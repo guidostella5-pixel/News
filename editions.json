@@ -849,5 +849,234 @@
       }
     ],
     "analysis": "Copertura aggiuntiva da una sola testata; nessuna nuova notizia specifica su Alassio rispetto a ieri."
+  },
+  {
+    "topic": "Milano Municipio 4 Forlanini",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Case di Quartiere: sospensione natalizia di corsi e segreteria",
+        "text": "Chiusura il 7 e 8 dicembre e dal 21 dicembre fino a nuova comunicazione. Articolo del 2 dicembre, recuperato estendendo la ricerca locale a sette giorni.",
+        "sources": [
+          {
+            "name": "Quindici News",
+            "url": "https://quindicinews.it/2026/12/02/festivita-a-milano-municipio-4-le-date-di-chiusura-di-corsi-e-segreteria/"
+          }
+        ],
+        "date": "2026-12-02",
+        "status": "NUOVA",
+        "changes": "Chiusura il 7 e 8 dicembre e dal 21 dicembre fino a nuova comunicazione. Articolo del 2 dicembre, recuperato estendendo la ricerca locale a sette giorni.",
+        "comparison": "Non reperita una seconda conferma diretta del Comune; il calendario comunale consultato riguarda la settimana precedente."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. QUATTRO: nessun nuovo articolo diretto verificato; Comune consultato, calendario precedente. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "USA: accordo bipartisan sulla sicurezza aerea",
+        "text": "Parlamentari di entrambi i partiti annunciano un'intesa su una proposta di legge per migliorare il tracciamento degli aeromobili. Non equivale all'approvazione definitiva.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/us/us-lawmakers-reach-deal-landmark-aviation-safety-legislation-2026-12-07/"
+          }
+        ],
+        "date": "2026-12-07",
+        "status": "NUOVA",
+        "changes": "Parlamentari di entrambi i partiti annunciano un'intesa su una proposta di legge per migliorare il tracciamento degli aeromobili. Non equivale all'approvazione definitiva.",
+        "comparison": "Unica fonte verificata."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Kiev e Londra preparano un accordo sui droni",
+        "text": "La presidenza ucraina annuncia l'obiettivo di sottoscrivere un accordo bilaterale entro fine anno; non risulta ancora firmato.",
+        "sources": [
+          {
+            "name": "Sky TG24",
+            "url": "https://tg24.sky.it/mondo/2026/12/07/guerra-ucraina-russia-ultime-notizie-diretta"
+          }
+        ],
+        "date": "2026-12-07",
+        "status": "NUOVA",
+        "changes": "La presidenza ucraina annuncia l'obiettivo di sottoscrivere un accordo bilaterale entro fine anno; non risulta ancora firmato.",
+        "comparison": "Dichiarazione della presidenza riportata da Sky; manca conferma indipendente della firma."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Estonia, Lettonia e Lituania",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "Nessuna novità verificata e distinta dallo storico nella ricerca disponibile; copertura non esaustiva.",
+    "news": [],
+    "analysis": "Non si può dedurre l'assenza di eventi dalla mancanza di riscontri. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Cina e Taiwan",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "Nessuna novità verificata e distinta dallo storico nella ricerca disponibile; copertura non esaustiva.",
+    "news": [],
+    "analysis": "Non si può dedurre l'assenza di eventi dalla mancanza di riscontri. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Medio Oriente",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Hormuz: prima spiegazione americana sulla perdita di un aereo militare",
+        "text": "Il comando americano attribuisce preliminarmente la perdita del velivolo a un errore delle proprie forze. Il pilota è stato recuperato; indagine aperta.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
+          }
+        ],
+        "date": "2026-12-06",
+        "status": "NUOVA",
+        "changes": "Il comando americano attribuisce preliminarmente la perdita del velivolo a un errore delle proprie forze. Il pilota è stato recuperato; indagine aperta.",
+        "comparison": "Reuters distingue la valutazione americana dalle versioni iraniane contrastanti."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "Nessuna novità verificata e distinta dallo storico nella ricerca disponibile; copertura non esaustiva.",
+    "news": [],
+    "analysis": "Non si può dedurre l'assenza di eventi dalla mancanza di riscontri. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Germania: ordini industriali in calo a ottobre",
+        "text": "Secondo i dati Destatis riportati da Repubblica, gli ordini scendono del 3,1% sul mese precedente e dello 0,8% sull'anno.",
+        "sources": [
+          {
+            "name": "la Repubblica",
+            "url": "https://www.repubblica.it/economia/2026/12/07/diretta/le_borse_7_dicembre_wall_street_nvidia_rosso_petrolio-425777621/"
+          }
+        ],
+        "date": "2026-12-07T08:48:00+01:00",
+        "status": "NUOVA",
+        "changes": "Secondo i dati Destatis riportati da Repubblica, gli ordini scendono del 3,1% sul mese precedente e dello 0,8% sull'anno.",
+        "comparison": "Dato statistico riportato dalla testata; non verificato direttamente sul sito Destatis."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Ultim’ora internazionale",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "Nessuna novità verificata e distinta dallo storico nella ricerca disponibile; copertura non esaustiva.",
+    "news": [],
+    "analysis": "Non si può dedurre l'assenza di eventi dalla mancanza di riscontri. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Milano e provincia",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "Nessuna novità verificata e distinta dallo storico nella ricerca disponibile; copertura non esaustiva.",
+    "news": [],
+    "analysis": "Non si può dedurre l'assenza di eventi dalla mancanza di riscontri. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "1 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Ovada: stazione di posta e centro polisportivo Geirino",
+        "text": "OvadaOnline riferisce che la stazione di posta di piazza Castello attende l'inaugurazione a dicembre; restano aperti i dossier piscina e gestione del Geirino. Articolo del 1 dicembre, finestra locale estesa a sette giorni.",
+        "sources": [
+          {
+            "name": "OvadaOnline / Il Piccolo",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/01/edifici-da-recuperare-e-cantieri-portati-a-termine-con-il-piccolo/"
+          }
+        ],
+        "date": "2026-12-01T08:00:00+01:00",
+        "status": "NUOVA",
+        "changes": "OvadaOnline riferisce che la stazione di posta di piazza Castello attende l'inaugurazione a dicembre; restano aperti i dossier piscina e gestione del Geirino. Articolo del 1 dicembre, finestra locale estesa a sette giorni.",
+        "comparison": "OvadaOnline e Il Piccolo appartengono allo stesso gruppo: una sola fonte. Non riproposta la Casa della Comunità già in archivio."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. AcquiNews ha restituito articoli fuori periodo; Radio Gold ha restituito un elenco, non utilizzato come fonte. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-07T18:04:02+01:00",
+    "title": "Edizione del 7 dicembre 2026 – sera",
+    "summary": "3 notizie distinte con collegamenti diretti verificati.",
+    "news": [
+      {
+        "title": "Savona: stanziamento per la videosorveglianza",
+        "text": "Il Comune destina 23 mila euro al potenziamento della videosorveglianza; ulteriori interventi restano subordinati alle risorse.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/07/leggi-notizia/argomenti/attualit/articolo/savona-nuove-telecamere-in-corso-svizzera-lettura-targhe-in-entrambe-le-direzioni-verso-lautost.html"
+          }
+        ],
+        "date": "2026-12-07T09:41:00+01:00",
+        "status": "NUOVA",
+        "changes": "Il Comune destina 23 mila euro al potenziamento della videosorveglianza; ulteriori interventi restano subordinati alle risorse.",
+        "comparison": "Unica fonte verificata; decisione amministrativa, non attestazione di impianto già operativo."
+      },
+      {
+        "title": "Pietra Ligure: quattro nuovi defibrillatori pubblici",
+        "text": "Il Comune comunica l'installazione di quattro dispositivi, portando a nove le postazioni pubbliche comunali; spesa di 11.590 euro.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/07/leggi-notizia/argomenti/pietrese/articolo/pietra-il-comune-rafforza-la-rete-salvavita-installati-4-nuovi-defibrillatori-in-spazi-pubblici.html"
+          }
+        ],
+        "date": "2026-12-07T15:40:00+01:00",
+        "status": "NUOVA",
+        "changes": "Il Comune comunica l'installazione di quattro dispositivi, portando a nove le postazioni pubbliche comunali; spesa di 11.590 euro.",
+        "comparison": "Comunicato comunale ripreso dalla testata; non è una conferma indipendente."
+      },
+      {
+        "title": "Alassio: avanzamento del recupero dell'ex mattatoio",
+        "text": "Il progetto da circa 655 mila euro prevede verde, spazi aggregativi e recupero degli edifici. Lavori in corso, non ancora conclusi. Fonte del 3 dicembre, finestra locale estesa.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/03/leggi-notizia/argomenti/attualit/articolo/alassio-lex-mattatoio-si-trasforma-parco-urbano-area-fitness-e-nuovi-spazi-di-aggregazione-foto.html"
+          }
+        ],
+        "date": "2026-12-03T14:45:00+01:00",
+        "status": "NUOVA",
+        "changes": "Il progetto da circa 655 mila euro prevede verde, spazi aggregativi e recupero degli edifici. Lavori in corso, non ancora conclusi. Fonte del 3 dicembre, finestra locale estesa.",
+        "comparison": "Resoconto del sopralluogo comunale; manca riscontro indipendente."
+      }
+    ],
+    "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Il Secolo XIX ha restituito una pagina di sezione, esclusa; altre testate e fonti istituzionali non verificate integralmente. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
   }
 ]
