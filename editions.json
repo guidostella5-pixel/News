@@ -463,5 +463,391 @@
       }
     ],
     "analysis": "Prima selezione da una sola testata; confronto indipendente non disponibile."
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Novità rispetto a ieri: iniziativa franco-baltica e dossier tecnologico asiatico.",
+    "news": [
+      {
+        "title": "Francia e Baltici chiedono una tregua immediata",
+        "text": "6 dicembre: dichiarazione congiunta di Francia, Estonia, Lettonia e Lituania per un cessate il fuoco in Ucraina. Il Guardian del 5 dicembre evidenzia anche la cooperazione contro sabotaggi e interferenze.",
+        "sources": [
+          {
+            "name": "AnewZ",
+            "url": "https://anewz.tv/world/world-news/27796/european-allies-urge-russia-to-accept-immediate-ceasefire/news"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      },
+      {
+        "title": "Taiwan e USA indagano sulle esportazioni di server IA",
+        "text": "7 dicembre: Reuters riferisce che Taipei collabora con Washington su possibili triangolazioni verso la Cina. Il ministero taiwanese segnala procedimenti giudiziari in corso e valuta ulteriori controlli.",
+        "sources": [
+          {
+            "name": "Reuters via The River",
+            "url": "https://985theriver.com/2026/12/06/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/"
+          },
+          {
+            "name": "Reuters via Yahoo",
+            "url": "https://malaysia.news.yahoo.com/taiwan-working-us-investigate-transshipment-232544021.html"
+          }
+        ]
+      },
+      {
+        "title": "Israele: Eisenkot annuncia la formazione di un governo",
+        "text": "6 dicembre: secondo il bollettino Argus, il presidente è stato informato della formazione dell'esecutivo; resta necessario il voto parlamentare. Riscontro indipendente non acquisito.",
+        "sources": [
+          {
+            "name": "Argus, bollettino del 7 dicembre",
+            "url": "https://argus.yeomniverse.com/en/archive/2026-12-07/"
+          }
+        ]
+      }
+    ],
+    "analysis": "Diplomazia europea e sicurezza tecnologica restano centrali. Le due ripubblicazioni Reuters non sono conferme indipendenti."
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Aggiornamenti del 5–6 dicembre.",
+    "news": [
+      {
+        "title": "Ucraina: pressione russa e richieste diplomatiche",
+        "text": "6 dicembre: AnewZ riferisce che Zelensky sollecita una posizione americana più ferma mentre proseguono le ostilità. La richiesta franco-baltica di tregua non equivale a un accordo.",
+        "sources": [
+          {
+            "name": "AnewZ",
+            "url": "https://anewz.tv/world/world-news/27796/european-allies-urge-russia-to-accept-immediate-ceasefire/news"
+          }
+        ]
+      },
+      {
+        "title": "Esportazioni agricole ucraine a rischio",
+        "text": "5 dicembre: il Guardian riporta la stima del ministro agricolo ucraino di un possibile calo del 15% delle esportazioni agricole nel prossimo anno, legato alle minacce alla logistica del Mar Nero. È una previsione, non un dato consuntivo.",
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      }
+    ],
+    "analysis": "La pressione sulle infrastrutture ha conseguenze economiche oltre che militari."
+  },
+  {
+    "topic": "Estonia, Lettonia e Lituania",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Nuova iniziativa comune dei tre Stati.",
+    "news": [
+      {
+        "title": "Francia e Baltici chiedono una tregua immediata",
+        "text": "6 dicembre: dichiarazione congiunta di Francia, Estonia, Lettonia e Lituania per un cessate il fuoco in Ucraina. Il Guardian del 5 dicembre evidenzia anche la cooperazione contro sabotaggi e interferenze.",
+        "sources": [
+          {
+            "name": "AnewZ",
+            "url": "https://anewz.tv/world/world-news/27796/european-allies-urge-russia-to-accept-immediate-ceasefire/news"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      }
+    ],
+    "analysis": "La novità è il coordinamento diplomatico dei tre governi, non soltanto la posizione estone riportata ieri."
+  },
+  {
+    "topic": "Cina e Taiwan",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Nuovo sviluppo rispetto al bollettino militare di ieri.",
+    "news": [
+      {
+        "title": "Taiwan e USA indagano sulle esportazioni di server IA",
+        "text": "7 dicembre: Reuters riferisce che Taipei collabora con Washington su possibili triangolazioni verso la Cina. Il ministero taiwanese segnala procedimenti giudiziari in corso e valuta ulteriori controlli.",
+        "sources": [
+          {
+            "name": "Reuters via The River",
+            "url": "https://985theriver.com/2026/12/06/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/"
+          },
+          {
+            "name": "Reuters via Yahoo",
+            "url": "https://malaysia.news.yahoo.com/taiwan-working-us-investigate-transshipment-232544021.html"
+          }
+        ]
+      }
+    ],
+    "analysis": "Il controllo delle tecnologie avanzate si affianca alle tensioni militari. Reuters è l'unica fonte giornalistica indipendente acquisita per questa notizia."
+  },
+  {
+    "topic": "Medio Oriente",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Aggiornamento preliminare da una fonte aggregatrice del 7 dicembre.",
+    "news": [
+      {
+        "title": "Israele: Eisenkot annuncia la formazione di un governo",
+        "text": "6 dicembre: secondo il bollettino Argus, il presidente è stato informato della formazione dell'esecutivo; resta necessario il voto parlamentare. Riscontro indipendente non acquisito.",
+        "sources": [
+          {
+            "name": "Argus, bollettino del 7 dicembre",
+            "url": "https://argus.yeomniverse.com/en/archive/2026-12-07/"
+          }
+        ]
+      },
+      {
+        "title": "Gaza: nuova tensione sulla tregua",
+        "text": "6 dicembre: Argus riferisce la morte di un dirigente militare di Hamas in un attacco israeliano. La notizia richiede riscontro da fonti primarie.",
+        "sources": [
+          {
+            "name": "Argus, bollettino del 7 dicembre",
+            "url": "https://argus.yeomniverse.com/en/archive/2026-12-07/"
+          }
+        ]
+      }
+    ],
+    "analysis": "Le prospettive politiche e la tenuta della tregua rimangono incerte. Copertura a fonte singola."
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Sicurezza e coordinamento europeo.",
+    "news": [
+      {
+        "title": "Francia e Baltici chiedono una tregua immediata",
+        "text": "6 dicembre: dichiarazione congiunta di Francia, Estonia, Lettonia e Lituania per un cessate il fuoco in Ucraina. Il Guardian del 5 dicembre evidenzia anche la cooperazione contro sabotaggi e interferenze.",
+        "sources": [
+          {
+            "name": "AnewZ",
+            "url": "https://anewz.tv/world/world-news/27796/european-allies-urge-russia-to-accept-immediate-ceasefire/news"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+          }
+        ]
+      }
+    ],
+    "analysis": "La cooperazione regionale si aggiunge al dialogo Europa-Golfo già trattato ieri."
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Tecnologia e commercio internazionale.",
+    "news": [
+      {
+        "title": "Taiwan e USA indagano sulle esportazioni di server IA",
+        "text": "7 dicembre: Reuters riferisce che Taipei collabora con Washington su possibili triangolazioni verso la Cina. Il ministero taiwanese segnala procedimenti giudiziari in corso e valuta ulteriori controlli.",
+        "sources": [
+          {
+            "name": "Reuters via The River",
+            "url": "https://985theriver.com/2026/12/06/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/"
+          },
+          {
+            "name": "Reuters via Yahoo",
+            "url": "https://malaysia.news.yahoo.com/taiwan-working-us-investigate-transshipment-232544021.html"
+          }
+        ]
+      }
+    ],
+    "analysis": "Le indagini sulle triangolazioni possono incidere sulla conformità delle catene di fornitura. Non sono disponibili in questa selezione nuove quotazioni dei mercati."
+  },
+  {
+    "topic": "Ultim’ora internazionale",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Selezione del mattino, non notizie in diretta.",
+    "news": [
+      {
+        "title": "Taiwan e USA indagano sulle esportazioni di server IA",
+        "text": "7 dicembre: Reuters riferisce che Taipei collabora con Washington su possibili triangolazioni verso la Cina. Il ministero taiwanese segnala procedimenti giudiziari in corso e valuta ulteriori controlli.",
+        "sources": [
+          {
+            "name": "Reuters via The River",
+            "url": "https://985theriver.com/2026/12/06/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/"
+          },
+          {
+            "name": "Reuters via Yahoo",
+            "url": "https://malaysia.news.yahoo.com/taiwan-working-us-investigate-transshipment-232544021.html"
+          }
+        ]
+      },
+      {
+        "title": "Israele: Eisenkot annuncia la formazione di un governo",
+        "text": "6 dicembre: secondo il bollettino Argus, il presidente è stato informato della formazione dell'esecutivo; resta necessario il voto parlamentare. Riscontro indipendente non acquisito.",
+        "sources": [
+          {
+            "name": "Argus, bollettino del 7 dicembre",
+            "url": "https://argus.yeomniverse.com/en/archive/2026-12-07/"
+          }
+        ]
+      }
+    ],
+    "analysis": "La notizia israeliana resta preliminare; quella tecnologica è riportata da Reuters."
+  },
+  {
+    "topic": "Milano e provincia",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Comunicati comunali del 4–5 dicembre.",
+    "news": [
+      {
+        "title": "Civiche benemerenze: cerimonia oggi",
+        "text": "5 dicembre: il Comune annuncia la consegna delle benemerenze il 7 dicembre al Teatro Dal Verme.",
+        "sources": [
+          {
+            "name": "Comune di Milano, comunicati",
+            "url": "https://www.comune.milano.it/it/notizie/comunicati-stampa?delta=40&sort=modified-"
+          }
+        ]
+      },
+      {
+        "title": "Parcheggi di interscambio: nuovo bando",
+        "text": "5 dicembre: il Comune annuncia un bando per Lampugnano e San Donato orientato alla sicurezza e all'accoglienza.",
+        "sources": [
+          {
+            "name": "Comune di Milano, comunicati",
+            "url": "https://www.comune.milano.it/it/notizie/comunicati-stampa?delta=40&sort=modified-"
+          }
+        ]
+      },
+      {
+        "title": "Accessibilità urbana",
+        "text": "4 dicembre: il Comune comunica il secondo posto di Milano all'Access City Award 2027.",
+        "sources": [
+          {
+            "name": "Comune di Milano, comunicati",
+            "url": "https://www.comune.milano.it/it/notizie/comunicati-stampa?delta=40&sort=modified-"
+          }
+        ]
+      }
+    ],
+    "analysis": "Novità rispetto alla cronaca dei Navigli di ieri. Fonte istituzionale unica; confronto giornalistico non acquisito."
+  },
+  {
+    "topic": "Milano Municipio 4 Forlanini",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Agenda di servizio, distinta dalle notizie pubblicate nelle ultime 72 ore. Date di pubblicazione degli avvisi comunali non disponibili.",
+    "news": [
+      {
+        "title": "Oggi: Otello al Teatro della Quattordicesima",
+        "text": "Il calendario municipale indica per il 7 dicembre alle 18 la trasmissione dell'opera dalla Scala.",
+        "sources": [
+          {
+            "name": "Municipio 4, calendario",
+            "url": "https://www.comune.milano.it/web/municipio-4/eventi"
+          }
+        ]
+      },
+      {
+        "title": "Casa di Quartiere Parea: ballo liscio",
+        "text": "Appuntamento in calendario l'11 dicembre alle 20:30.",
+        "sources": [
+          {
+            "name": "Municipio 4, calendario",
+            "url": "https://www.comune.milano.it/web/municipio-4/eventi"
+          }
+        ]
+      }
+    ],
+    "analysis": "QUATTRO consultato: l'articolo sulle presentazioni di Porta Monforte è del 15 novembre, già trattato ieri e fuori anche dalla finestra di sette giorni; non riproposto come novità. Nessuna nuova cronaca specifica verificata."
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Notizie del 4–6 dicembre; estensione a sette giorni per Acqui.",
+    "news": [
+      {
+        "title": "Orba: accordo tra Comuni per la sicurezza del torrente",
+        "text": "5 dicembre: OvadaOnline segnala un'intesa per un'opera di regimazione delle acque.",
+        "sources": [
+          {
+            "name": "OvadaOnline, notizie datate",
+            "url": "https://ovadaonline.ilpiccolo.net/ultima-ora/"
+          }
+        ]
+      },
+      {
+        "title": "Lerma: confronto su Gorzente e Piota",
+        "text": "5 dicembre: annunciato un incontro pubblico sul ripristino dei torrenti.",
+        "sources": [
+          {
+            "name": "OvadaOnline, notizie datate",
+            "url": "https://ovadaonline.ilpiccolo.net/ultima-ora/"
+          }
+        ]
+      },
+      {
+        "title": "Ferrovia Ovada–Alessandria",
+        "text": "4 dicembre: OvadaOnline indica il 30 dicembre come termine della procedura per la riapertura, non come data di ripresa dei treni.",
+        "sources": [
+          {
+            "name": "OvadaOnline, notizie datate",
+            "url": "https://ovadaonline.ilpiccolo.net/ultima-ora/"
+          }
+        ]
+      },
+      {
+        "title": "Acqui: servizi e lavori pubblici",
+        "text": "3 dicembre, finestra estesa: L'Ancora segnala il rinvio del punto sull'asilo nido e l'approvazione del regolamento sugli interventi sul suolo pubblico.",
+        "sources": [
+          {
+            "name": "L'Ancora, numero del 3 dicembre",
+            "url": "https://www.settimanalelancora.it/2026/12/03/lancora-sul-numero-45-in-edicola-da-giovedi-3-dicembre-2/"
+          }
+        ]
+      }
+    ],
+    "analysis": "Rispetto a ieri emergono infrastrutture e sicurezza idraulica. Le fonti coprono aree diverse, senza conferma incrociata dei singoli fatti."
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-07T06:02:55+01:00",
+    "title": "Rassegna del mattino – 7 dicembre 2026",
+    "summary": "Ulteriori notizie del 6 dicembre, non ripetute dall'edizione precedente.",
+    "news": [
+      {
+        "title": "Trasporto pubblico: richiesta di incontro sindacale",
+        "text": "La Filt Cgil chiede un confronto urgente con la presidenza provinciale sull'esternalizzazione di una quota del servizio Tpl Linea.",
+        "sources": [
+          {
+            "name": "SavonaNews, edizione del 6 dicembre",
+            "url": "https://www.savonanews.it/2026/12/06/mobile/tutte-le-notizie.html"
+          }
+        ]
+      },
+      {
+        "title": "Savona: proposte sulla raccolta differenziata",
+        "text": "La stampa locale segnala proposte di estensione dei contenitori intelligenti e riduzione della TARI; non risultano decisioni approvate.",
+        "sources": [
+          {
+            "name": "SavonaNews, edizione del 6 dicembre",
+            "url": "https://www.savonanews.it/2026/12/06/mobile/tutte-le-notizie.html"
+          }
+        ]
+      },
+      {
+        "title": "Albenga: giornate FAI per le scuole",
+        "text": "SavonaNews riferisce la partecipazione di circa 500 studenti ad Albenga nell'ambito delle iniziative scolastiche FAI.",
+        "sources": [
+          {
+            "name": "SavonaNews, edizione del 6 dicembre",
+            "url": "https://www.savonanews.it/2026/12/06/mobile/tutte-le-notizie.html"
+          }
+        ]
+      }
+    ],
+    "analysis": "Copertura aggiuntiva da una sola testata; nessuna nuova notizia specifica su Alassio rispetto a ieri."
   }
 ]
