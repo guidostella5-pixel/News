@@ -1078,5 +1078,54 @@
       }
     ],
     "analysis": "Gli elementi pubblicati sono separati per tema primario; le dichiarazioni e i dati non confermati autonomamente sono attribuiti alle fonti. Il Secolo XIX ha restituito una pagina di sezione, esclusa; altre testate e fonti istituzionali non verificate integralmente. Copertura delle fonti richieste parziale; esclusi i risultati senza permalink verificabile e i doppioni dello storico. L'ora della notizia è riportata solo se disponibile; altrimenti è indicata la data."
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-10T07:46:42.272Z",
+    "title": "Prima rassegna venatoria – 10 dicembre 2026",
+    "summary": "Notizie della settimana su normativa venatoria, storia e peste suina africana.",
+    "news": [
+      {
+        "title": "Lombardia: torna il bollettino Meteo Beccaccia",
+        "date": "2026-12-07",
+        "status": "NUOVA",
+        "text": "Federcaccia Lombardia ricorda che il protocollo invernale prevede bollettini settimanali fino al 31 gennaio 2027 per tutelare le beccacce durante le ondate di gelo. La pubblicazione è prevista entro le 10.30 del martedì e riguarda le province lombarde, esclusa Sondrio. Occorre consultare il bollettino vigente per conoscere eventuali sospensioni del prelievo.",
+        "sources": [
+          {
+            "name": "Federcaccia Lombardia",
+            "url": "https://federcaccialombardia.it/2026/12/07/inizia-il-mese-di-dicembre-riparte-il-meteo-beccaccia/"
+          }
+        ]
+      },
+      {
+        "title": "Storia delle armi venatorie: approfondimento sulla doppietta francese Darne",
+        "date": "2026-12-06",
+        "status": "NUOVA",
+        "text": "Armi e Tiro dedica un contributo video alla storia e alle varianti della doppietta francese Darne, un esempio di progettazione non convenzionale nella storia delle armi da caccia. L'articolo è di carattere storico e collezionistico.",
+        "sources": [
+          {
+            "name": "Armi e Tiro",
+            "url": "https://www.armietiro.it/darne-storia-di-una-doppietta-originale-come-poche"
+          }
+        ]
+      },
+      {
+        "title": "PSA: il commissario accoglie le richieste urgenti del Piemonte",
+        "date": "2026-12-05",
+        "status": "NUOVA",
+        "text": "Secondo TGR Piemonte, il commissario straordinario ha accolto le richieste regionali di rafforzamento del contenimento dei cinghiali. La Regione teme la diffusione del virus attraverso la Val Bormida, in particolare nell'area di Piana Crixia. Il servizio riferisce 845 positività cumulative in Piemonte e un nuovo incontro previsto per l'11 dicembre. ANSA aveva documentato la richiesta regionale del 3 dicembre. Per conoscere le disposizioni applicabili alle singole unità di gestione occorre consultare gli atti ufficiali: il servizio giornalistico non sostituisce le autorizzazioni locali.",
+        "sources": [
+          {
+            "name": "TGR Piemonte",
+            "url": "https://www.rainews.it/tgr/piemonte/video/2026/12/peste-suina-si-del-commissario-a-nuove-misure-in-piemonte-per-proteggere-i-maiali-006d7708-b730-4731-a2dd-1396a97f1771.html"
+          },
+          {
+            "name": "ANSA",
+            "url": "https://www.ansa.it/liguria/notizie/2026/12/03/assessore-piemonte-autorizzare-misure-urgenti-per-contenere-la-peste-suina_709e4548-0b90-4654-bb24-a1544623c3b0.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
