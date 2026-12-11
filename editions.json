@@ -1127,5 +1127,105 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-11T12:03:44+01:00",
+    "title": "Aggiornamento 11 dicembre 2026",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Bilancio UE 2028–2034: negoziato rinviato a gennaio",
+        "date": "2026-12-10",
+        "status": "NUOVA",
+        "text": "Il confronto sul bilancio pluriennale è rinviato alla seconda metà di gennaio dopo che il governo spagnolo uscente ha dichiarato di non poter sottoscrivere un accordo. Resta sospesa anche la decisione sul prestito da 45 miliardi per Kiev. L'Italia contesta la distribuzione degli oneri e la riduzione delle risorse regionali. I due articoli Reuters descrivono rispettivamente il rinvio e la posizione italiana; non costituiscono conferme indipendenti.",
+        "sources": [
+          {
+            "name": "Reuters – rinvio",
+            "url": "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/"
+          },
+          {
+            "name": "Reuters – Italia",
+            "url": "https://www.reuters.com/world/italys-meloni-pours-cold-water-chances-december-deal-eu-budget-2026-12-10/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Estonia, Lettonia e Lituania",
+    "date": "2026-12-11T12:03:44+01:00",
+    "title": "Aggiornamento 11 dicembre 2026",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Estonia: nuove restrizioni agli acquisti immobiliari",
+        "date": "2026-12-09",
+        "status": "NUOVA",
+        "text": "Il Parlamento ha approvato con 71 voti favorevoli e uno contrario restrizioni agli acquisti immobiliari da parte di cittadini russi e bielorussi senza titolo di soggiorno e di società registrate nei due Paesi. La misura non è retroattiva; l'entrata in vigore è prevista il primo gennaio 2027, previa firma presidenziale. La motivazione dichiarata riguarda la sicurezza nazionale. Fonte unica consultata.",
+        "sources": [
+          {
+            "name": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-11T12:03:44+01:00",
+    "title": "Aggiornamento 11 dicembre 2026",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Banche centrali e G20: gli appuntamenti economici di fine anno",
+        "date": "2026-12-11",
+        "status": "NUOVA",
+        "text": "La prossima settimana concentra le riunioni delle banche centrali europee e asiatiche, il vertice G20 e importanti risultati societari. Reuters segnala aspettative di rialzo dei tassi nell'area euro, nel Regno Unito e in Giappone: si tratta di attese di mercato, non di decisioni già adottate. Fonte unica.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-11T12:03:44+01:00",
+    "title": "Aggiornamento 11 dicembre 2026",
+    "summary": "2 notizie verificate.",
+    "news": [
+      {
+        "title": "Ovada: mercatini natalizi con iniziativa benefica",
+        "date": "2026-12-09T10:00:00+01:00",
+        "status": "NUOVA",
+        "text": "Il 12 e 13 dicembre, dalle 9.30 alle 19, i giardini della scuola di musica vicino a via San Paolo ospiteranno mercatini, laboratori e spettacoli per famiglie. Il ricavato delle fotografie nella casetta natalizia sarà destinato alla Fondazione Cigno. Fonte unica.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/09/natale-2026-ovada-ospita-i-mercatini-tra-giochi-e-solidarieta/"
+          }
+        ]
+      },
+      {
+        "title": "Ovada: porte aperte all'istituto Pertini",
+        "date": "2026-12-09T07:00:00+01:00",
+        "status": "NUOVA",
+        "text": "La secondaria di via Galliera presenta l'offerta formativa venerdì 11 dicembre dalle 18 alle 20. Sabato 12, dalle 10 alle 12, sono previste visite alle primarie Damilano e Giovanni Paolo II e alle scuole dell'infanzia di via Dania e via Galliera. Gli incontri sono rivolti alle famiglie in vista delle iscrizioni. Fonte unica.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/09/ovada-il-pertini-apre-le-sue-porte-a-studenti-e-famiglie-della-citta/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
