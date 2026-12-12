@@ -1451,5 +1451,139 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "1 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "Mosca: contestate le valutazioni ufficiali sull'avanzata russa",
+        "text": "NUOVA — 10 dicembre, aggiornato l'11. Reuters confronta il rapporto del capo di stato maggiore russo con le stime di analisti indipendenti, che contestano l'entità dei guadagni territoriali dichiarati. Le valutazioni divergenti rendono difficile stabilire il controllo effettivo delle aree contese. Fonte giornalistica unica.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russian-generals-ukraine-war-claims-raise-eyebrows-home-abroad-2026-12-10/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Cina e Taiwan",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "1 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "Washington esprime preoccupazione per la modernizzazione militare cinese",
+        "text": "NUOVA — 11 dicembre. Il comando statunitense del Pacifico considera la crescita delle capacità militari cinesi una sfida alla stabilità regionale. Pechino riferisce contemporaneamente di colloqui tecnici bilaterali sulla cooperazione militare. Reuters riporta entrambe le posizioni; non si tratta di due conferme giornalistiche indipendenti.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/aerospace-defense/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-stability-2026-12-11/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "1 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "India: nuove regole per gli account delle applicazioni di messaggistica",
+        "text": "NUOVA — 12 dicembre. Dal primo gennaio le nuove registrazioni dovranno essere associate alla SIM del telefono. Per gli account esistenti sono previsti controlli progressivi, senza una scadenza definitiva comunicata. Il governo invoca il contrasto alle frodi, mentre associazioni digitali contestano la proporzionalità delle misure. Fonte unica: Reuters.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Milano e provincia",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "1 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "Triennale: programma culturale dal 15 al 20 dicembre",
+        "text": "NUOVA — 12 dicembre, ore 11:57. Il 15 dicembre sarà presentata la programmazione 2027; in serata è prevista una proiezione dedicata all'architettura di Bruno Morassutti, con ingresso gratuito previa registrazione. Fonte unica.",
+        "sources": [
+          {
+            "name": "Mi-Lorenteggio",
+            "url": "https://www.mi-lorenteggio.com/2026/12/12/triennale-milano-appuntamenti-dal-15-al-20-dicembre-2026/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "3 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "Finale Ligure: confronto sul piano turistico 2027",
+        "text": "NUOVA — 12 dicembre, ore 07:32. Il 15 dicembre alle 15 a Finalborgo si terrà un incontro degli operatori turistici presso il complesso di Santa Caterina. Saranno presentati dati di settore e strategie promozionali, con spazio per le osservazioni degli operatori. Fonte unica.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/12/leggi-notizia/argomenti/finalese/articolo/turismo-a-finale-ligure-la-plenaria-degli-operatori-strategie-e-progetti-per-il-2027.html"
+          }
+        ]
+      },
+      {
+        "title": "Savona: domenica torna la fiera di Santa Lucia",
+        "text": "NUOVA — 12 dicembre, ore 00:00. La manifestazione del 13 dicembre interesserà via Paleocapa, corso Italia e via Manzoni, con bancarelle natalizie e prodotti alimentari. La tradizione risale ai primi decenni del Novecento. Fonte unica.",
+        "sources": [
+          {
+            "name": "Il Secolo XIX",
+            "url": "https://www.ilsecoloxix.it/savona/news/torna-fiera-santa-lucia-tradizione-torroni-k2au1pmq/"
+          }
+        ]
+      },
+      {
+        "title": "Finale Ligure: interventi contro la contaminazione da PFAS",
+        "text": "NUOVA — 11 dicembre, ore 14:45. Secondo il Comune, tre pozzi erano stati esclusi dalla distribuzione prima del superamento dei limiti. Sono allo studio trattamenti a carboni attivi e nuove fonti di approvvigionamento; si indaga anche sulle possibili infiltrazioni fognarie, senza averne accertato il ruolo causale. Fonte unica, basata sulle dichiarazioni comunali.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/11/leggi-notizia/argomenti/attualit/articolo/pfas-finale-ligure-prevenzione-filtri-nuovi-pozzi.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-12T17:56:30+01:00",
+    "title": "Aggiornamento serale – 12 dicembre 2026",
+    "summary": "1 notizie nuove verificate.",
+    "news": [
+      {
+        "title": "Finalese: giornata commemorativa delle squadre venatorie",
+        "text": "NUOVA — 11 dicembre, ore 15:30. SavonaNews annuncia per il 12 dicembre un incontro commemorativo con oltre cinquanta cacciatori del comprensorio. L'articolo ricorda anche le limitazioni territoriali legate alla PSA nelle precedenti stagioni; non documenta nuove ordinanze né conferma l'effettivo svolgimento dell'iniziativa. Fonte unica.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/11/leggi-notizia/argomenti/finalese/articolo/dino-gallo-battuta-di-caccia-secondo-anniversario-morte.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
