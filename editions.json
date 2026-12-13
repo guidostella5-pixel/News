@@ -1690,5 +1690,132 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-13T11:58:43+01:00",
+    "title": "Rassegna del 13 dicembre 2026 – mezzogiorno",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "G20: Londra propone standard internazionali per la sicurezza dell’IA",
+        "date": "2026-12-13",
+        "status": "NUOVA",
+        "text": "Il governo britannico intende avviare a Miami un negoziato sulla supervisione umana dei sistemi di intelligenza artificiale più avanzati, in vista della presidenza britannica del G20 nel 2027. Le proposte riguardano trasparenza, verifica dei rischi e possibilità di intervento umano. L’intesa non è ancora raggiunta.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/"
+          }
+        ],
+        "comparison": "Fonte unica."
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-13T11:58:43+01:00",
+    "title": "Rassegna del 13 dicembre 2026 – mezzogiorno",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Kiev annuncia preparativi per un nuovo scambio di prigionieri",
+        "date": "2026-12-12",
+        "status": "SVILUPPO",
+        "text": "Dopo le aperture alla tregua festiva già riportate il 12 dicembre, il presidente ucraino ha annunciato che sono in preparazione ulteriori scambi di prigionieri, a seguito dei colloqui mediati dagli Stati Uniti. Non è stata comunicata una data definitiva. Kiev ha inoltre contestato la propria esclusione dal vertice G20 di Miami.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/"
+          }
+        ],
+        "comparison": "Fonte unica."
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-13T11:58:43+01:00",
+    "title": "Rassegna del 13 dicembre 2026 – mezzogiorno",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "USA e Vietnam: prevista la firma di un accordo commerciale",
+        "date": "2026-12-12",
+        "status": "NUOVA",
+        "text": "La Casa Bianca ha annunciato l’intenzione di firmare un accordo commerciale con il Vietnam durante il G20. Proseguono anche i negoziati con l’India, per i quali Washington prospetta un possibile avanzamento significativo. Si tratta di annunci negoziali, non di accordi già entrati in vigore.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
+          }
+        ],
+        "comparison": "Fonte unica."
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-13T11:58:43+01:00",
+    "title": "Rassegna del 13 dicembre 2026 – mezzogiorno",
+    "summary": "2 notizie verificate.",
+    "news": [
+      {
+        "title": "Acqui: accordo per riattivare le cure termali pubbliche",
+        "date": "2026-12-11",
+        "status": "NUOVA",
+        "text": "Regione e Comune hanno sottoscritto l’intesa per ripristinare le prestazioni termali sanitarie a Palazzo Levi. Sono previsti 750 mila euro nel triennio 2026–2028 e venti postazioni per cure inalatorie, con gestione ASL e apertura prevista nella primavera 2027. Il progetto non equivale ancora alla riapertura integrale delle terme turistiche.",
+        "sources": [
+          {
+            "name": "Comune di Acqui Terme",
+            "url": "https://comune.acquiterme.al.it/Dettaglionews?IDNews=430761"
+          },
+          {
+            "name": "Quotidiano Piemontese",
+            "url": "https://www.quotidianopiemontese.it/2026/12/11/acqui-terme-firmato-laccordo-per-il-rilancio-delle-terme-servizi-sanitari-al-via-nella-primavera-2027/"
+          }
+        ],
+        "comparison": "Il Comune conferma l’intesa; Quotidiano Piemontese aggiunge una previsione di 160 mila euro per lo studio idrogeologico. Le cifre di gestione annuale riportate non coincidono esattamente."
+      },
+      {
+        "title": "Acqui e Monferrato: riprese di una serie televisiva previste a marzo",
+        "date": "2026-12-11T19:33:00+01:00",
+        "status": "NUOVA",
+        "text": "L’incontro dell’11 dicembre tra Regione, Comune e produzione Palomar ha riguardato la serie I giorni del giudizio, con riprese previste da marzo 2027 e quattro serate sulla Rai. Il progetto rientra nella promozione territoriale del Monferrato; eventuali benefici turistici restano da misurare.",
+        "sources": [
+          {
+            "name": "AcquiNews",
+            "url": "https://acquinews.ilpiccolo.net/2026/12/11/serie-tv-ad-acqui-e-in-monferrato-lincontro-tra-cirio-e-degli-esposti/"
+          }
+        ],
+        "comparison": "Fonte unica."
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-13T11:58:43+01:00",
+    "title": "Rassegna del 13 dicembre 2026 – mezzogiorno",
+    "summary": "Aggiornamento epidemiologico nella finestra venatoria di sette giorni.",
+    "news": [
+      {
+        "title": "PSA: nuovo positivo a Castellania Coppi, Piemonte a 846 casi",
+        "date": "2026-12-06",
+        "status": "SVILUPPO",
+        "text": "Il bollettino IZS con dati al 6 dicembre registra un ulteriore cinghiale positivo in provincia di Alessandria, rispetto ai 845 casi piemontesi citati nella rassegna del 10 dicembre. La Liguria resta a 1.395, per un totale di 2.241. I comuni interessati sono 209. I dati cumulativi locali comprendono 25 positività a Cassinelle, 21 a Molare e 29 a Ovada; non sono nuovi ritrovamenti settimanali.",
+        "sources": [
+          {
+            "name": "IZS Piemonte Liguria Valle d’Aosta",
+            "url": "https://www.izsplv.it/it/notizie/308-peste-suina-africana/2480-i-controlli-per-la-psa%E2%80%93in-liguria-nessun-positivo-uno-in-piemonte.html"
+          }
+        ],
+        "comparison": "Fonte unica."
+      }
+    ],
+    "analysis": ""
   }
 ]
