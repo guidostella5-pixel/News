@@ -1817,5 +1817,68 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-13T18:01:29+01:00",
+    "title": "Rassegna serale – 13 dicembre 2026",
+    "summary": "Una notizia verificata.",
+    "news": [
+      {
+        "title": "CAI Ovada: oltre trenta escursioni nel programma 2027",
+        "status": "NUOVA",
+        "date": "2026-12-13T09:00:00+01:00",
+        "text": "Il CAI presenterà il calendario annuale il 18 dicembre. La prima uscita è prevista il 16 gennaio tra Portofino e San Fruttuoso; le passeggiate serali estive si terranno tra il 15 giugno e il 27 luglio. Confermata la polentata sul Tobbio il 3 ottobre. Fonte unica: OvadaOnline.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/13/cai-il-presepe-sul-tobbio-saluta-il-2026-e-guarda-a-un-anno-intenso/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-13T18:01:29+01:00",
+    "title": "Rassegna serale – 13 dicembre 2026",
+    "summary": "Una notizia verificata.",
+    "news": [
+      {
+        "title": "Guado del Letimbro: accordo transattivo a Montegrosso",
+        "status": "NUOVA",
+        "date": "2026-12-13T07:20:00+01:00",
+        "text": "Il Comune di Savona ha raggiunto un accordo da 2.900 euro per chiudere il contenzioso con un privato relativo al guado. La controversia riguardava i provvedimenti adottati dopo l'incidente del 2019. Il TAR aveva riconosciuto la necessità della chiusura per sicurezza, contestando però l'attribuzione degli obblighi al ricorrente. L'intesa non equivale a una riapertura del passaggio. Fonte unica: SavonaNews.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/13/leggi-notizia/argomenti/cronaca-2/articolo/savona-guado-sul-letimbro-a-montegrosso-chiuso-con-un-accordo-il-contenzioso-tra-privato-e-comune.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-13T18:01:29+01:00",
+    "title": "Rassegna serale – 13 dicembre 2026",
+    "summary": "Una notizia verificata.",
+    "news": [
+      {
+        "title": "Federcaccia presenta il bilancio sociale 2025",
+        "status": "NUOVA",
+        "date": "2026-12-11",
+        "text": "All'assemblea nazionale dell'11 dicembre la federazione ha presentato la settima rendicontazione sociale. Dichiara 713 iniziative territoriali, di cui 128 ambientali e 353 sociali, e stima un impatto socioeconomico di circa 4,48 milioni di euro, in crescita del 37,3% rispetto al 2024. La rilevazione non comprende tutte le sezioni. Si tratta di una stima pubblicata dalla federazione stessa, non di una conferma indipendente.",
+        "sources": [
+          {
+            "name": "Federcaccia",
+            "url": "https://www.federcaccia.org/bilancio-sociale-2025/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
