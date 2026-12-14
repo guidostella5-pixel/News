@@ -1880,5 +1880,84 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-14T12:01:45+01:00",
+    "title": "Rassegna di mezzogiorno – 14 dicembre 2026",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Xi e vertici UE: confronto su commercio e Ucraina",
+        "status": "NUOVA",
+        "date": "2026-12-14",
+        "text": "Il 13 dicembre a Miami i vertici europei hanno incontrato il presidente cinese. Pechino chiede che la diversificazione commerciale europea non comporti una riduzione dei rapporti con la Cina; Bruxelles insiste sulla necessità di riequilibrare gli scambi e sollecita un contributo cinese alla pace in Ucraina. Reuters riporta anche la posizione cinese, mentre il portale europeo conferma le richieste dei rappresentanti UE.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/chinas-xi-meets-eus-costa-von-der-leyen-miami-2026-12-13/"
+          },
+          {
+            "name": "EU Neighbours East",
+            "url": "https://euneighbourseast.eu/news/latest-news/eu-leaders-call-on-china-to-support-a-credible-path-towards-peace-in-ukraine/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Milano Municipio 4 Forlanini",
+    "date": "2026-12-14T12:01:45+01:00",
+    "title": "Rassegna di mezzogiorno – 14 dicembre 2026",
+    "summary": "2 notizie verificate.",
+    "news": [
+      {
+        "title": "Via Tertulliano: riqualificazione con doppio senso di marcia",
+        "status": "NUOVA",
+        "date": "2026-12-12",
+        "text": "Secondo Urbanfile, il cantiere è programmato dal 14 dicembre per nove mesi, con investimento di 230 mila euro. Sono previsti attraversamenti rialzati, marciapiedi più accessibili e nuove alberature. La prima fase riguarda il tratto tra via Cadolini e il civico 70; il progetto conserva la circolazione nei due sensi. Fonte unica.",
+        "sources": [
+          {
+            "name": "Urbanfile",
+            "url": "https://blog.urbanfile.org/2026/12/12/milano-calvairate-riqualificazione-via-tertulliano-doppio-senso/"
+          }
+        ]
+      },
+      {
+        "title": "Piazza Imperatore Tito: avanzano i lavori di depavimentazione",
+        "status": "NUOVA",
+        "date": "2026-12-14",
+        "text": "Il sopralluogo fotografico di Urbanfile documenta la rimozione dell'asfalto in una porzione della piazza precedentemente utilizzata anche per la sosta irregolare. Il cantiere, avviato a fine luglio, riguarda la sistemazione dello spazio pubblico. Fonte unica.",
+        "sources": [
+          {
+            "name": "Urbanfile",
+            "url": "https://blog.urbanfile.org/2026/12/14/milano-calvairate-aggiornamento-dal-cantiere-per-riqualificare-piazza-imperatore-tito-dicembre-2026/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Milano e provincia",
+    "date": "2026-12-14T12:01:45+01:00",
+    "title": "Rassegna di mezzogiorno – 14 dicembre 2026",
+    "summary": "1 notizie verificate.",
+    "news": [
+      {
+        "title": "Verziere: emergono le nuove facciate della sede Campari",
+        "status": "NUOVA",
+        "date": "2026-12-14",
+        "text": "Urbanfile documenta la progressiva rimozione delle protezioni del cantiere di corso Europa 2. La ristrutturazione dell'edificio del 1967 comprende una sopraelevazione di tre piani e la riproposizione del disegno della facciata originaria. I lavori, iniziati nel 2025, sono ancora in corso. Fonte unica.",
+        "sources": [
+          {
+            "name": "Urbanfile",
+            "url": "https://blog.urbanfile.org/2026/12/14/milano-centro-storico-cantieri-san-babila-verziere-dicembre-2026/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
