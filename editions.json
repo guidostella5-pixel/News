@@ -2042,5 +2042,135 @@
     "summary": "Nessuna nuova notizia verificata da pubblicare in questa edizione.",
     "news": [],
     "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "PSA: tre nuove positività in Piemonte e Liguria",
+        "status": "SVILUPPO",
+        "date": "2026-12-14T14:47:00+01:00",
+        "text": "Il bollettino IZS al 13 dicembre porta il totale cumulativo da 2.241 a 2.244 rispetto al precedente aggiornamento del 6 dicembre. Due nuovi casi nel Cuneese (Gottasecca e Monesiglio), uno a Isola del Cantone nel Genovese. Piemonte a 848, Liguria a 1.396; restano 209 i comuni interessati. La Voce di Alba riprende i dati dell’istituto e riferisce che i focolai negli allevamenti piemontesi sono invariati. Non costituisce una rilevazione epidemiologica indipendente.",
+        "sources": [
+          {
+            "name": "IZS Piemonte Liguria Valle d’Aosta",
+            "url": "https://www.izsplv.it/it/notizie/308-peste-suina-africana/2482-i-controlli-per-la-psa%E2%80%93in-liguria-un-positivo-due-in-piemonte.html"
+          },
+          {
+            "name": "La Voce di Alba",
+            "url": "https://www.lavocedialba.it/2026/12/14/leggi-notizia/argomenti/agricoltura-6/articolo/peste-suina-africana-a-gottasecca-e-monesiglio-i-due-nuovi-casi-nel-cuneese.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "Scambio di prigionieri: restituiti 500 per parte",
+        "status": "SVILUPPO",
+        "date": "2026-12-15",
+        "text": "Dopo i preparativi riportati il 13 dicembre, Reuters riferisce che Russia e Ucraina hanno effettuato una prima tranche di scambi, con 500 prigionieri restituiti da ciascuna parte. È un risultato concreto distinto dalle trattative sulla tregua. Fonte unica verificata; ora di pubblicazione non accertata.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "FMI: attesa una nuova tranche per Kiev il 22 dicembre",
+        "status": "NUOVA",
+        "date": "2026-12-15T17:32:00+01:00",
+        "text": "Secondo due fonti citate da Reuters, il consiglio del Fondo monetario dovrebbe deliberare il 22 dicembre su circa 1,6 miliardi di dollari destinati all’Ucraina. L’approvazione porterebbe a 3,9 miliardi le erogazioni del programma quadriennale. Il Fondo non ha commentato l’indiscrezione; la decisione resta da formalizzare. Fonte giornalistica unica verificata.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/markets/funds/imf-set-approve-fresh-funding-ukraine-december-22-2026-12-15/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "Bruxelles propone regole comuni per il riciclo",
+        "status": "NUOVA",
+        "date": "2026-12-15",
+        "text": "La Commissione propone di uniformare i criteri nazionali sui rifiuti e sui materiali recuperati, anche per ridurre la dipendenza dalle importazioni di materie prime critiche. Il pacchetto riguarda rifiuti elettronici, batterie, edilizia e frazione organica. Per quest’ultima prevede obiettivi di valorizzazione del 40% nel 2035 e del 65% nel 2045. Si tratta di una proposta, non di obblighi già in vigore. Fonte unica verificata; ora non accertata.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/european-commission-proposes-new-recycling-rules-boost-industry-security-2026-12-15/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Medio Oriente",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "Iraq: petroliera colpita nei pressi di Bassora",
+        "status": "NUOVA",
+        "date": "2026-12-15T17:18:00+01:00",
+        "text": "Il ministero del Petrolio iracheno ha confermato un attacco contro una petroliera. Secondo un funzionario portuale citato da Reuters, i danni sono limitati e l’equipaggio è al sicuro. La responsabilità non è stata accertata. L’episodio si inserisce nel quadro delle difficoltà delle esportazioni energetiche irachene. Fonte unica verificata.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/drone-attack-strikes-tanker-near-iraqs-basra-oil-port-sources-say-2026-12-15/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Cina e Taiwan",
+    "date": "2026-12-15T17:59:46+01:00",
+    "title": "Aggiornamento serale",
+    "summary": "Una notizia verificata in questa edizione.",
+    "news": [
+      {
+        "title": "G20: confronto commerciale USA-Cina prima della scadenza della tregua",
+        "status": "SVILUPPO",
+        "date": "2026-12-15",
+        "text": "Rispetto all’annuncio dell’incontro conviviale riportato il 13 dicembre, Reuters precisa che i colloqui riguardano anche la proroga della sospensione delle misure commerciali in scadenza il 10 gennaio. Washington prevede una possibile estensione, ma non è stato annunciato un accordo. Restano divergenze su tecnologia e controlli alle esportazioni. Fonte unica verificata; ora non accertata.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
