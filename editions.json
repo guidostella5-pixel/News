@@ -1959,5 +1959,88 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-15T06:04:42+01:00",
+    "title": "Rassegna del 15 dicembre 2026 – mattino",
+    "summary": "1 aggiornamenti verificati.",
+    "news": [
+      {
+        "title": "G20: divergenze sulla responsabilità della guerra in Ucraina",
+        "text": "Il 14 dicembre, durante il vertice in Florida, diversi governi occidentali hanno chiesto a Mosca di porre fine alla guerra. Il presidente russo, intervenuto a distanza, ha respinto la definizione di invasione illegale. Il presidente statunitense ha auspicato una tregua natalizia, attribuendo responsabilità negoziali a entrambe le parti. Non risulta un accordo operativo. Fonte unica.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+          }
+        ],
+        "date": "2026-12-14",
+        "status": "SVILUPPO"
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-15T06:04:42+01:00",
+    "title": "Rassegna del 15 dicembre 2026 – mattino",
+    "summary": "1 aggiornamenti verificati.",
+    "news": [
+      {
+        "title": "Euro ai minimi da marzo 2025",
+        "text": "Il 14 dicembre la moneta unica è scesa a circa 1,07 dollari. Reuters collega il movimento alle aspettative sui tassi statunitensi ed europei; gli aumenti attesi dagli operatori non costituiscono decisioni già adottate. Fonte unica.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+          }
+        ],
+        "date": "2026-12-14",
+        "status": "NUOVA"
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-15T06:04:42+01:00",
+    "title": "Rassegna del 15 dicembre 2026 – mattino",
+    "summary": "2 aggiornamenti verificati.",
+    "news": [
+      {
+        "title": "Cassinelle e Prasco nella graduatoria regionale per gli impianti sportivi",
+        "text": "Sette comuni alessandrini figurano tra i beneficiari del bando piemontese per i centri sotto i 15 mila abitanti. La dotazione complessiva regionale è di 1,8 milioni per 31 interventi; il contributo copre fino all’80% delle spese ammissibili, con un tetto di 100 mila euro per progetto. Non sono indicati gli importi individuali dei due comuni. Fonte unica.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/14/impianti-sportivi-fondi-regionali-per-sette-comuni-dellalessandrino/"
+          }
+        ],
+        "date": "2026-12-14T07:51:00+01:00",
+        "status": "NUOVA"
+      },
+      {
+        "title": "Ovada: bilancio 2027 in consiglio il 18 dicembre",
+        "text": "Il bilancio preventivo sarà esaminato venerdì. Tra gli interventi illustrati figura il riordino dell’area presso lo Stura, sostenuto da un contributo di quasi due milioni di euro, che interessa la sosta dei mezzi pesanti e dei camper e i collegamenti con il centro. L’approvazione è ancora attesa. Fonte unica.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/14/ovada-ce-il-bilancio-per-il-2027-tra-progetti-e-interventi/"
+          }
+        ],
+        "date": "2026-12-14T06:59:00+01:00",
+        "status": "NUOVA"
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-15T06:04:42+01:00",
+    "title": "Rassegna del 15 dicembre 2026 – mattino",
+    "summary": "Nessuna nuova notizia verificata da pubblicare in questa edizione.",
+    "news": [],
+    "analysis": ""
   }
 ]
