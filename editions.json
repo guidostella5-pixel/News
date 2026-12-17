@@ -2172,5 +2172,55 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "title": "Ovada: appuntamenti natalizi e sosta gratuita",
+    "summary": "Il programma del prossimo fine settimana nel centro storico.",
+    "news": [
+      {
+        "title": "Ovada: gospel, mercato locale e parcheggi gratuiti sabato",
+        "text": "Il 19 dicembre alle 15:30 è previsto un concerto gospel davanti alla parrocchia dell’Assunta. Domenica 20 la Pro Loco organizza un mercato di prodotti locali. Sabato la sosta negli stalli blu sarà gratuita per tutta la giornata; è previsto anche un trenino natalizio. Fonte unica.",
+        "status": "NUOVA",
+        "date": "2026-12-16T10:00:00+01:00",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/16/ovada-il-natale-entra-nel-vivo-con-un-week-end-di-musica-e-bancarelle/"
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-17T06:03:12+01:00",
+    "analysis": ""
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "title": "Cronaca e viabilità savonese",
+    "summary": "Due incidenti sulla provinciale del Cadibona nella giornata di mercoledì.",
+    "news": [
+      {
+        "title": "Cadibona: due incidenti sulla SP29 in poche ore",
+        "text": "Il 16 dicembre un incidente nei pressi della galleria Fugona ha provocato il blocco del traffico; una persona è stata trasportata all’ospedale San Paolo in codice giallo. La stessa arteria era già stata interessata in mattinata da un altro incidente in località Maschio. Non è accertato che le limitazioni siano ancora in vigore. Fonte unica.",
+        "status": "NUOVA",
+        "date": "2026-12-16T13:49:00+01:00",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/16/leggi-notizia/argomenti/cronaca-2/articolo/incidente-sulla-provinciale-del-colle-di-cadibona-traffico-bloccato-e-code.html"
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-17T06:03:12+01:00",
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "title": "Aggiornamento venatorio",
+    "summary": "Nessuna nuova notizia verificata rispetto alle precedenti pubblicazioni nella ricerca effettuata sugli ultimi sette giorni.",
+    "news": [],
+    "date": "2026-12-17T06:03:12+01:00",
+    "analysis": ""
   }
 ]
