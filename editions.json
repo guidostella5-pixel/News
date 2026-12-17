@@ -2222,5 +2222,104 @@
     "news": [],
     "date": "2026-12-17T06:03:12+01:00",
     "analysis": ""
+  },
+  {
+    "topic": "Unione europea",
+    "date": "2026-12-17T12:04:34+01:00",
+    "title": "Rassegna di mezzogiorno – 17 dicembre 2026",
+    "summary": "Adesione di Ucraina e Moldova",
+    "news": [
+      {
+        "title": "NUOVA – Via libera ai restanti gruppi negoziali per l’adesione",
+        "text": "17 dicembre: Reuters riferisce che i leader UE hanno raggiunto un accordo per avviare i negoziati sui due gruppi tematici ancora da aprire, comprendenti agricoltura e ambiente. Le conclusioni del vertice del 16 dicembre indicano l’obiettivo di aprire i gruppi rimanenti entro fine anno per Ucraina e Moldova. Non si tratta di una decisione di adesione immediata: restano da completare negoziati e riforme. Reuters identifica nell’Ungheria il principale ostacolo precedente.",
+        "sources": [
+          {
+            "name": "Reuters – Internazionale",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
+          },
+          {
+            "name": "Consiglio europeo",
+            "url": "https://www.consilium.europa.eu/it/meetings/european-council/2026/12/16/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Milano Municipio 4 Forlanini",
+    "date": "2026-12-17T12:04:34+01:00",
+    "title": "Rassegna di mezzogiorno – 17 dicembre 2026",
+    "summary": "Consiglio municipale del 17 dicembre (finestra locale estesa a sette giorni)",
+    "news": [
+      {
+        "title": "NUOVA – Studentato e mobilità all’ordine del giorno del Municipio 4",
+        "text": "Avviso dell’11 dicembre: seduta prevista il 17 dicembre alle 18:45 in via Oglio 18. Tra i punti figurano la proposta sui servizi dello studentato di via Ucelli di Nemi e gli accordi quadro per la mobilità, con indirizzi per il programma delle opere pubbliche 2027–2029. Si tratta di argomenti da discutere, non di deliberazioni già adottate. Fonte unica istituzionale.",
+        "sources": [
+          {
+            "name": "Comune di Milano – convocazione ufficiale",
+            "url": "https://www.comune.milano.it/documents/7400886/7896818/Cons%2B17.12.26.pdf/22d7461f-8475-bad6-e789-e7cc1fc4febe?t=1797238547533#page=1"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-17T12:04:34+01:00",
+    "title": "Rassegna di mezzogiorno – 17 dicembre 2026",
+    "summary": "Viabilità dell’Alto Ovadese",
+    "news": [
+      {
+        "title": "SVILUPPO – Lerma: ponte sul Piota, chiusura totale prevista per dieci giorni",
+        "text": "16 dicembre, ore 07:00. Dopo l’annuncio dell’incontro pubblico riportato nell’edizione del 7 dicembre, emergono dettagli sul progetto di consolidamento del ponte della SP170. Il primo lotto potrebbe partire a febbraio 2027 senza interrompere il traffico; per il secondo si prevede un senso unico alternato e una chiusura completa di dieci giorni durante le vacanze scolastiche estive. Investimento previsto di 800 mila euro. Il calendario dipende dalla revisione progettuale e dalle condizioni del torrente. Fonte unica: OvadaOnline.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/16/lerma-ponte-sul-piota-lavori-in-primavera-e-chiusura-limitata/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-17T12:04:34+01:00",
+    "title": "Rassegna di mezzogiorno – 17 dicembre 2026",
+    "summary": "Limitazioni stradali",
+    "news": [
+      {
+        "title": "NUOVA – Cantieri sulle provinciali del Melogno e di Borghetto",
+        "text": "Il bollettino FIE Liguria del 16 dicembre, verificato alle 06:26, segnala sensi unici alternati sulla SP490 del Melogno con scadenze previste il 18 e il 22 dicembre. Sulla SP60 Borghetto Santo Spirito–Bardineto il restringimento è previsto dalle 8:30 alle 18:30 fino al 22 dicembre, con una seconda fase dall’11 al 21 gennaio. Fonte unica: bollettino FIE.",
+        "sources": [
+          {
+            "name": "FIE Liguria",
+            "url": "https://liguria.fieitalia.it/2026/12/16/bollettino-di-mercoledi-16-dicembre-2026/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-17T12:04:34+01:00",
+    "title": "Rassegna di mezzogiorno – 17 dicembre 2026",
+    "summary": "Normativa venatoria e posizione delle associazioni",
+    "news": [
+      {
+        "title": "NUOVA – Sicilia: Federcaccia riferisce il rigetto della richiesta cautelare sul calendario",
+        "text": "16 dicembre: secondo Federcaccia Sicilia, il TAR di Palermo ha respinto con decreto n. 831 la richiesta di sospensione cautelare del calendario venatorio approvato l’11 dicembre. Il comunicato proviene da una parte coinvolta nel giudizio; non è una decisione definitiva sul merito e il testo del decreto non è stato verificato direttamente.",
+        "sources": [
+          {
+            "name": "Federcaccia Sicilia",
+            "url": "https://www.federcaccia.org/federcaccia-sicilia-il-tar-respinge-lennesima-richiesta-di-sopensione-cautelare-del-calendario-la-caccia-rimane-aperta/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
