@@ -2430,5 +2430,80 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Politica internazionale",
+    "date": "2026-12-18T12:01:54+01:00",
+    "title": "Sicurezza delle rotte marittime",
+    "summary": "Vertice diplomatico a Berlino.",
+    "news": [
+      {
+        "title": "NUOVA – Otto paesi discutono la sicurezza della navigazione",
+        "text": "18 dicembre 2026. È previsto a Berlino un incontro tra i ministri degli Esteri di Germania, Francia, Regno Unito, Italia, Egitto, Pakistan, Arabia Saudita e Turchia. Al centro del confronto le minacce alla navigazione nel Mar Nero, nello stretto di Hormuz e nel Mar Rosso, con ripercussioni sui costi energetici e alimentari. Il vertice è annunciato, non risultano ancora accordi conclusi. Fonte unica: Reuters.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-18T12:01:54+01:00",
+    "title": "BCE: rialzo dei tassi",
+    "summary": "Nuova decisione di politica monetaria.",
+    "news": [
+      {
+        "title": "NUOVA – BCE: rialzo di 25 punti base",
+        "text": "17 dicembre 2026. La BCE ha deciso di aumentare i tre tassi ufficiali: dal 23 dicembre il tasso sui depositi sarà del 2,75%, quello sulle operazioni principali del 2,90% e quello sui prestiti marginali del 3,15%. Le nuove proiezioni indicano inflazione al 3,1% nel 2026 e nel 2027, anche per la persistenza del rincaro energetico. La banca centrale non ha anticipato un percorso vincolante per le prossime decisioni. Fonte istituzionale unica.",
+        "sources": [
+          {
+            "name": "BCE",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Milano e provincia",
+    "date": "2026-12-18T12:01:54+01:00",
+    "title": "Cantieri e riqualificazioni",
+    "summary": "Aggiornamenti urbanistici a Portello e San Babila.",
+    "news": [
+      {
+        "title": "NUOVA – Portello: aggiornamento sul cantiere Rai",
+        "text": "18 dicembre 2026. Urbanfile pubblica un aggiornamento fotografico sui lavori del nuovo centro di produzione Rai in via Gattamelata 5, nell’area di Fieramilanocity. Fonte unica.",
+        "sources": [
+          {
+            "name": "Urbanfile",
+            "url": "https://blog.urbanfile.org/2026/12/18/milano-portello-nuovo-centro-di-produzione-rai-il-cantiere-di-via-gattamelata-a-dicembre-2026/"
+          }
+        ]
+      },
+      {
+        "title": "NUOVA – Corso Europa 11: riqualificazione completata",
+        "text": "18 dicembre 2026. Urbanfile documenta il completamento della riqualificazione dell’edificio progettato da Luigi Caccia Dominioni, nella zona di San Babila. Fonte unica.",
+        "sources": [
+          {
+            "name": "Urbanfile",
+            "url": "https://blog.urbanfile.org/2026/12/18/milano-centro-storico-corso-europa-11-completata-riqualificazione-caccia-dominioni/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-18T12:01:54+01:00",
+    "title": "Monitoraggio venatorio",
+    "summary": "Nessuna ulteriore novità verificata nelle fonti consultate negli ultimi sette giorni.",
+    "news": [],
+    "analysis": ""
   }
 ]
