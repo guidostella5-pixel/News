@@ -2321,5 +2321,114 @@
       }
     ],
     "analysis": ""
+  },
+  {
+    "topic": "Russia e Ucraina",
+    "date": "2026-12-18T06:00:15+01:00",
+    "title": "Rassegna del 18 dicembre 2026 – mattino",
+    "summary": "1 aggiornamento verificato.",
+    "news": [
+      {
+        "title": "SVILUPPO – Tregue festive: Mosca annuncia l’estensione al Mar Nero",
+        "date": "2026-12-17",
+        "status": "SVILUPPO",
+        "text": "Rispetto alle sospensioni festive già annunciate, il Cremlino ha precisato che la tregua riguarderebbe anche il Mar Nero, a condizione che Kiev non effettui attacchi nella zona. Reuters riferisce tre pause di 48 ore tra il 24 dicembre e l’8 gennaio. La precisazione interessa anche la navigazione commerciale e le esportazioni agricole; non equivale a una garanzia di sicurezza permanente. Fonte unica.",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Economia internazionale",
+    "date": "2026-12-18T06:00:15+01:00",
+    "title": "Rassegna del 18 dicembre 2026 – mattino",
+    "summary": "1 aggiornamento verificato.",
+    "news": [
+      {
+        "title": "NUOVA – Taiwan aumenta il tasso ufficiale al 2,125%",
+        "date": "2026-12-17",
+        "status": "NUOVA",
+        "text": "La banca centrale ha deciso un aumento di 0,125 punti percentuali con decorrenza 18 dicembre, per contenere le pressioni inflazionistiche. Reuters evidenzia che si tratta del primo rialzo dal marzo 2024 e che la previsione di crescita 2026 è salita al 13,5%. Il comunicato ufficiale conferma la decisione e ne illustra le motivazioni monetarie.",
+        "sources": [
+          {
+            "name": "Banca centrale di Taiwan",
+            "url": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Ovada Acqui Terme Ovadese Acquese",
+    "date": "2026-12-18T06:00:15+01:00",
+    "title": "Rassegna del 18 dicembre 2026 – mattino",
+    "summary": "1 aggiornamento verificato.",
+    "news": [
+      {
+        "title": "SVILUPPO – Bilancio 2027: confermate le risorse sociali",
+        "date": "2026-12-17T07:59:00+01:00",
+        "status": "SVILUPPO",
+        "text": "In vista della seduta consiliare del 18 dicembre, già segnalata nello storico, OvadaOnline precisa che la proposta mantiene aliquote e tariffe e conferma gli interventi per emergenze abitative, sostegno agli affitti, famiglie con minori e inserimento lavorativo. Il voto deve ancora avvenire. Fonte unica.",
+        "sources": [
+          {
+            "name": "OvadaOnline",
+            "url": "https://ovadaonline.ilpiccolo.net/2026/12/17/ovada-nel-bilancio-di-previsione-conferma-per-le-risorse-sul-sociale/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Savona Alassio Riviera ligure",
+    "date": "2026-12-18T06:00:15+01:00",
+    "title": "Rassegna del 18 dicembre 2026 – mattino",
+    "summary": "1 aggiornamento verificato.",
+    "news": [
+      {
+        "title": "NUOVA – Albenga: sosta gratuita il 23 e 24 dicembre",
+        "date": "2026-12-17T08:19:00+01:00",
+        "status": "NUOVA",
+        "text": "SavonaNews riferisce che nelle due giornate precedenti il Natale sarà possibile parcheggiare gratuitamente ad Albenga, con l’obiettivo di agevolare gli acquisti e le visite al centro cittadino. Fonte unica.",
+        "sources": [
+          {
+            "name": "SavonaNews",
+            "url": "https://www.savonanews.it/2026/12/17/mobile/leggi-notizia/argomenti/attualit/articolo/albenga-parcheggi-gratuiti-il-23-e-24-dicembre-per-gli-acquisti-di-natale.html"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
+  },
+  {
+    "topic": "Caccia, ambiente e attrezzature",
+    "date": "2026-12-18T06:00:15+01:00",
+    "title": "Rassegna del 18 dicembre 2026 – mattino",
+    "summary": "1 aggiornamento verificato.",
+    "news": [
+      {
+        "title": "NUOVA – Federcaccia: corso gratuito per l’abilitazione venatoria",
+        "date": "2026-12-14",
+        "status": "NUOVA",
+        "text": "Nella finestra venatoria di sette giorni, Federcaccia ha presentato Obiettivo Licenza, un percorso online gratuito di dodici ore articolato in sei moduli, comprendente normativa, fauna, ambiente e primo soccorso. Le lezioni sono fruibili senza orari prestabiliti e comprendono un’app per esercitarsi sui quesiti. Il corso prepara all’esame, ma non sostituisce l’abilitazione. Fonte unica: comunicato dell’organizzatore.",
+        "sources": [
+          {
+            "name": "Federcaccia",
+            "url": "https://www.federcaccia.org/obiettivo-licenza-federcaccia-e-beretta-insieme-per-formare-i-nuovi-cacciatori/"
+          }
+        ]
+      }
+    ],
+    "analysis": ""
   }
 ]
